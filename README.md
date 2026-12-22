@@ -1,6 +1,7 @@
 [color my tree](https://colormytree.me/2026/01M9VTA5WNFYJ4GEMJ6W8RDFND) pls
 
-<img width="540" height="286" alt="image" src="https://github.com/user-attachments/assets/2a1560e9-67ea-4c0f-acb2-5c0eaf38ed5a" />
+<img width="220" height="121" alt="image" src="https://github.com/user-attachments/assets/20c1afc9-e549-4c88-8cf2-8b0e545e3471" />
+
 
 
 <p align="center"><img width="250" height="200" alt="image" src="https://github.com/user-attachments/assets/36172485-8ff6-4aa5-92c3-1ee5ee8f6564" />
