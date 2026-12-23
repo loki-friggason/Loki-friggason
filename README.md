@@ -50,10 +50,5 @@ my main fandoms are kuroko no basketball, Harry Potter, Naruto, Marvel And the V
 <p align="center">  <span style="color:#B87333;">"yeah."</span>
 <p align="center">  <span style="color:#B87333;">"me too."</span>
 <details>
-<summary>fandoms! </summary>
-
-my main fandoms are kuroko no basketball, Harry Potter, Naruto, Marvel And the Vampire diaries. if you're in ang of these fandoms as well, PLEASPLEASEEASEEE INTERACT💔 especially tvd fans omg pls i love tvd
-
-
 
 
