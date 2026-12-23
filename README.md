@@ -27,6 +27,15 @@ my main fandoms are kuroko no basketball, Harry Potter, Naruto, Marvel And the V
 
 </details>
 
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=loki-friggason&label=VAMPIRES&color=7A0E05&style=for-the-badge" />
+</p>
+
+<p align="center">
+ look how lonely I am omg wow
+</p>
+
 <p align="center"><img width="800" height="398" alt="image" src="https://github.com/user-attachments/assets/33fb5a79-7c3a-45fe-9b9e-205509763f9b" />
 
 
