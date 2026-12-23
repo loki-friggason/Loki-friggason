@@ -49,6 +49,6 @@ my main fandoms are kuroko no basketball, Harry Potter, Naruto, Marvel And the V
 <p align="center">  <span style="color:#B87333;">"you alright, Freddie?" </span>
 <p align="center">  <span style="color:#B87333;">"yeah."</span>
 <p align="center">  <span style="color:#B87333;">"me too."</span>
-<details>
+
 
 
