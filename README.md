@@ -1,6 +1,13 @@
 [color my tree](https://colormytree.me/2026/01M9VTA5WNFYJ4GEMJ6W8RDFND) pls
 
-<img width="540" height="286" alt="image" src="https://github.com/user-attachments/assets/33fb5a79-7c3a-45fe-9b9e-205509763f9b" />
+<details>
+<summary>my fictionkins</summary>
+
+Elena gilbert (the Vampire diaries), Sakura haruno (from naruto), kushina Uzumaki (from naruto)! you can refer to me as any of the mentioned kins, but you can also call me by my own name! Livian ❤️‍🩹
+
+</details>
+
+<p align="center"><img width="800" height="398" alt="image" src="https://github.com/user-attachments/assets/33fb5a79-7c3a-45fe-9b9e-205509763f9b" />
 
 
 
@@ -13,3 +20,7 @@
 <p align="center">  <span style="color:#B87333;">"you alright, Freddie?" </span>
 <p align="center">  <span style="color:#B87333;">"yeah."</span>
 <p align="center">  <span style="color:#B87333;">"me too."</span>
+<details>
+<summary>fandoms! </summary>
+
+my main fandoms are kuroko no basketball, Harry Potter, Naruto, Marvel And the Vampire diaries. if you're in ang of these fandoms as well, PLEASPLEASEEASEEE INTERACT💔 especially tvd fans omg pls i love tvd
