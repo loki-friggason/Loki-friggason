@@ -3,11 +3,13 @@
 <details>
 <summary>my fictionkins</summary>
 
-Elena gilbert (the Vampire diaries), Sakura haruno (from naruto), kushina Uzumaki (from naruto)! you can refer to me as any of the mentioned kins, but you can also call me by my own name! Livian ❤️‍🩹
+Katerina Petrova (the Vampire diaries), Sakura haruno (from naruto), kushina Uzumaki (from naruto), Anna Marie / Rogue (from Marvel's X-Men)! you can refer to me as any of the mentioned kins, but you can also call me by my own name! Livian ❤️‍🩹
 
  <p align="center">me btw:
 
-<p align="center"><img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/bfb156c9-bc25-4371-a0c2-a57681db5653" /> <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/1c81d230-ffef-46d2-9b06-41b11746400e" /> <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/1a42ebf0-9eed-45ae-a8ba-4bd97c070f69" />
+<p align="center"><img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/63ca1d99-3011-4ad6-b9f5-9e162316d2c1" />
+ <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/1c81d230-ffef-46d2-9b06-41b11746400e" /> <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/1a42ebf0-9eed-45ae-a8ba-4bd97c070f69" /><img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/203231b5-664f-49ef-8239-6e1d941779f7" />
+
 
 
 </details>
