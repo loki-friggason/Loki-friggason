@@ -1,5 +1,3 @@
-[color my tree](https://colormytree.me/2026/01M9VTA5WNFYJ4GEMJ6W8RDFND) pls
-
 <details>
 <summary>my fictionkins</summary>
 
