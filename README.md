@@ -10,35 +10,42 @@
   " />
       </p></h3>
       <p align="center"><img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/07f4daf7-6e69-46eb-8d8b-b2fe425d0918" />
-
 </p>
     </td>
   </tr>
 </table>
-<details>
-<summary>my fictionkins</summary>
-
-Katerina Petrova (the Vampire diaries), Sakura haruno (from naruto), kushina Uzumaki (from naruto), Anna Marie / Rogue (from Marvel's X-Men)! you can refer to me as any of the mentioned kins, but you can also call me by my own name! Livian ❤️‍🩹
-
- <p align="center">me btw:
-
-<p align="center"><img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/63ca1d99-3011-4ad6-b9f5-9e162316d2c1" />
- <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/1c81d230-ffef-46d2-9b06-41b11746400e" /> <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/1a42ebf0-9eed-45ae-a8ba-4bd97c070f69" /><img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/203231b5-664f-49ef-8239-6e1d941779f7" />
-
-
 </details>
 
+<div align="center">
 <details>
-
- <summary>yumeships!!</summary>
-
-im nonsharing specifically for damon salvatore👀👀,  kakashi hatake ANDDD George Fabian weasley. but im selective sharing for loki! since my friend meichu yumes with him🥺 
-
+  <summary>byi</summary>
+  <table align="center" width="60%">
+  <tr>
+    <td align="center">
+      <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=2000&pause=1000&color=DDA15E&center=true&vCenter=true&width=400&lines=dni+to+thorki+shippers;dni+lokicest+shippers;dni+homophobes+,+transphobes;or+just+weirdos+in+general" />
+<div align="center">(i like this animation🥺) 
+    </td>
+  </tr>
+</table>
 </details>
 
-<details>
-<summary>fandoms! </summary>
 
-my main fandoms are kuroko no basketball, Harry Potter, Naruto, Marvel And the Vampire diaries. if you're in ang of these fandoms as well, PLEASPLEASEEASEEE INTERACT💔 especially tvd fans omg pls i love tvd
+<p align="center">
+<details>
+<summary>other socials</summary>
+<p align="center">
+discord
+<p align="center">
+  <a href="https://discord.com/users/1455014990946898126">
+   <img width="26" height="21" alt="image" src="https://github.com/user-attachments/assets/481fa221-ec78-42d5-8fae-c8376a5e3184" /><img width="100" height="100" alt="image"src="https://github.com/user-attachments/assets/aa8245dc-4efc-419f-a118-6b5d85f1b2ce"/><img width="26" height="21" alt="image" src="https://github.com/user-attachments/assets/b98283a4-6702-401d-aee6-3ac84a6f033c" />
+
+<p align="center">
+guns.lol
+<p align="center">
+  <a href="https://guns.lol/livians">
+  <img width="26" height="21" alt="image" src="https://github.com/user-attachments/assets/097cfc04-deba-4664-856c-76c08a9d0b6c" /><img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/ae0ab2d0-6355-4396-9be2-f9244ae4dea9" /><img width="26" height="21" alt="image" src="https://github.com/user-attachments/assets/64227554-bcf4-4573-814e-86a991008f77" />
+
+  </a>
+</p>
 
 </details>
