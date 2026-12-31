@@ -49,3 +49,7 @@ guns.lol
 </p>
 
 </details>
+<details>
+  <summary>awards</summary>
+  @pt-everypony 's mantis & damon yumeshipper! 
+</details>
