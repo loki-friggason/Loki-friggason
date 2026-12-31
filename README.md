@@ -51,5 +51,7 @@ guns.lol
 </details>
 <details>
   <summary>awards</summary>
-  @pt-everypony 's mantis & damon yumeshipper! 
+  <a href="https://github.com/pt-everypony">@pt-everypony</a>'s mantis (from Marvel) 
+  
+  damon yumeshipper (from tvd) 
 </details>
